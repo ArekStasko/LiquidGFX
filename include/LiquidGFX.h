@@ -11,8 +11,17 @@
 
 typedef uint16_t lgfx_color_t;
 
+typedef struct
+{
+    uint16_t width;
+    uint16_t height;
+    uint16_t stride;
+    lgfx_color_t *pixels;
+} lgfx_surface_t;
+
 lgfx_color_t lgfx_rgb565(
     uint8_t r, uint8_t g, uint8_t b
     )
+
 
 #endif //LIQUIDGFX_H
