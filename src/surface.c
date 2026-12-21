@@ -35,5 +35,27 @@ bool lgfx_surface_set_pixel(
     lgfx_color_t color
 )
 {
+	if(surface == NULL || surface->pixels == NULL) return false;
+    if(x < 0 || y < 0) return false;
+	if(x >= surface->width || y >= surface->height) return false;
 
+    size_t index = y * surface->stride + x;
+    surface->pixels[index] = color;
+    return true;
+}
+
+bool lgfx_surface_get_pixel(
+    const lgfx_surface_t *surface,
+    int x,
+    int y,
+    lgfx_color_t *color
+)
+{
+  if(surface == NULL || surface->pixels == NULL) return false;
+  if(x < 0 || y < 0) return false;
+  if(x >= surface->width || y >= surface->height) return false;
+
+  size_t index = y * surface->stride + x;
+  *color = surface->pixels[index];
+  return true;
 }
