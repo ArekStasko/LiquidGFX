@@ -28,6 +28,18 @@ bool lgfx_surface_init(
     return true;
 }
 
+bool validate_surface_params(
+    lgfx_surface_t *surface,
+    int x,
+    int y,
+)
+{
+  	if(surface == NULL || surface->pixels == NULL) return false;
+    if(x < 0 || y < 0) return false;
+	if(x >= surface->width || y >= surface->height) return false;
+    return true;
+}
+
 bool lgfx_surface_set_pixel(
     lgfx_surface_t *surface,
     int x,
@@ -35,27 +47,23 @@ bool lgfx_surface_set_pixel(
     lgfx_color_t color
 )
 {
-	if(surface == NULL || surface->pixels == NULL) return false;
-    if(x < 0 || y < 0) return false;
-	if(x >= surface->width || y >= surface->height) return false;
+	bool validation_result = validate_surface_params(surface, x, y);
 
-    size_t index = y * surface->stride + x;
+    size_t index = (size_t)y * surface->stride + x;
     surface->pixels[index] = color;
     return true;
 }
 
 bool lgfx_surface_get_pixel(
-    const lgfx_surface_t *surface,
+    lgfx_surface_t *surface,
     int x,
     int y,
     lgfx_color_t *color
 )
 {
-  if(surface == NULL || surface->pixels == NULL) return false;
-  if(x < 0 || y < 0) return false;
-  if(x >= surface->width || y >= surface->height) return false;
+  bool validation_result = validate_surface_params(surface, x, y);
 
-  size_t index = y * surface->stride + x;
+  size_t index = (size_t)y * surface->stride + x;
   *color = surface->pixels[index];
   return true;
 }
