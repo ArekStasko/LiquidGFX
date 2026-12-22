@@ -23,8 +23,33 @@ lgfx_color_t lgfx_rgb565(
     uint8_t r, uint8_t g, uint8_t b
     );
 
-bool lgfx_surface_clear(
+bool lgfx_surface_init(
     lgfx_surface_t *surface,
+    uint16_t width,
+    uint16_t height,
+    uint16_t stride,
+    lgfx_color_t *pixels,
+    size_t pixel_capacity
+);
+
+void lgfx_surface_clear(
+    lgfx_surface_t *surface,
+    lgfx_color_t color
+);
+
+void lgfx_draw_line(
+    lgfx_surface_t *surface,
+    int x0,
+    int y0,
+    int x1,
+    int y1,
+    lgfx_color_t color
+);
+
+bool lgfx_surface_set_pixel(
+    lgfx_surface_t *surface,
+    int x,
+    int y,
     lgfx_color_t color
 );
 

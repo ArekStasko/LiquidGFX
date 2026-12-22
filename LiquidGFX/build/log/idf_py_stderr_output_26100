@@ -1,0 +1,155 @@
+[0;33m--- esp-idf-monitor 1.5.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x4004883b: uart_tx_one_char_uart in ROM
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0;33m--- 0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+[0m
+[0;33m--- 0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+[0m
+[0;33m--- 0x40375b12: panic_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/panic.c:463
+0x4037b109: esp_system_abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/esp_system_chip.c:92
+0x40382649: abort at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c:38
+0x4037b0ff: _esp_error_check_failed at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_err.c:49
+0x42009143: run_lgfx_test at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:123 (discriminator 5)
+0x4200941d: app_main at /home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/main/LiquidGFX.c:239
+0x4201c94b: main_task at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x4037bb9d: vPortTaskWrapper at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40375a4c: esp_restart_noos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/system_internal.c:158
+[0m
+[0m

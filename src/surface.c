@@ -31,7 +31,7 @@ bool lgfx_surface_init(
 bool validate_surface_params(
     lgfx_surface_t *surface,
     int x,
-    int y,
+    int y
 )
 {
   	if(surface == NULL || surface->pixels == NULL) return false;
@@ -54,6 +54,25 @@ bool lgfx_surface_set_pixel(
     return true;
 }
 
+void lgfx_surface_clear(
+    lgfx_surface_t *surface,
+    lgfx_color_t color
+)
+{
+    if (surface == NULL || surface->pixels == NULL)
+        return;
+
+    for (int y = 0; y < surface->height; y++)
+    {
+        for (int x = 0; x < surface->width; x++)
+        {
+            size_t index = (size_t)y * surface->stride + x;
+
+            surface->pixels[index] = color;
+        }
+    }
+}
+
 bool lgfx_surface_get_pixel(
     lgfx_surface_t *surface,
     int x,
@@ -65,15 +84,5 @@ bool lgfx_surface_get_pixel(
 
   size_t index = (size_t)y * surface->stride + x;
   *color = surface->pixels[index];
-  return true;
-}
-
-bool lgfx_surface_clear(
-    lgfx_surface_t *surface,
-    lgfx_color_t color
-)
-{
-  if(surface == NULL || surface->pixels == NULL) return false;
-
   return true;
 }

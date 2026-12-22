@@ -32,5 +32,5 @@ direct_dependencies:
 - espressif/esp_lcd_ili9341
 - idf
 manifest_hash: 85ff37883ad728d1d5045848c42c95dcc26597bee7ee04be64ddbb09f5c9a739
-target: esp32
+target: esp32s3
 version: 2.0.0
