@@ -67,3 +67,13 @@ bool lgfx_surface_get_pixel(
   *color = surface->pixels[index];
   return true;
 }
+
+bool lgfx_surface_clear(
+    lgfx_surface_t *surface,
+    lgfx_color_t color
+)
+{
+  if(surface == NULL || surface->pixels == NULL) return false;
+
+  return true;
+}

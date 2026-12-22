@@ -23,5 +23,10 @@ lgfx_color_t lgfx_rgb565(
     uint8_t r, uint8_t g, uint8_t b
     );
 
+bool lgfx_surface_clear(
+    lgfx_surface_t *surface,
+    lgfx_color_t color
+);
+
 
 #endif //LIQUIDGFX_H
