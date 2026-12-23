@@ -1,7 +1,7 @@
 {
     "version":            "1.1",
     "project_name":       "LiquidGFX",
-    "project_version":    "bbd2d29-dirty",
+    "project_version":    "409e7b8-dirty",
     "project_path":       "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX",
     "idf_path":           "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1",
     "build_dir":          "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/build",

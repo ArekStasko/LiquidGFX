@@ -19,6 +19,12 @@ typedef struct
     lgfx_color_t *pixels;
 } lgfx_surface_t;
 
+typedef struct
+{
+  uint16_t x;
+  uint16_t y;
+} lgfx_point_t;
+
 lgfx_color_t lgfx_rgb565(
     uint8_t r, uint8_t g, uint8_t b
     );
@@ -38,6 +44,15 @@ void lgfx_surface_clear(
 );
 
 void lgfx_draw_line(
+    lgfx_surface_t *surface,
+    int x0,
+    int y0,
+    int x1,
+    int y1,
+    lgfx_color_t color
+);
+
+void lgfx_draw_rect(
     lgfx_surface_t *surface,
     int x0,
     int y0,

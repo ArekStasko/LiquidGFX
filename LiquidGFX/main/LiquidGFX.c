@@ -185,39 +185,11 @@ static void run_lgfx_test(
     lgfx_surface_clear(&surface, black);
 
     lgfx_draw_line(
-        &surface, 20, 40, 219, 40, red
+        &surface, 1, 40, 80, 120, red
     );
 
-    lgfx_draw_line(
-        &surface, 20, 60, 219, 60, green
-    );
-
-    lgfx_draw_line(
-        &surface, 20, 80, 219, 80, blue
-    );
-
-    lgfx_draw_line(
-        &surface, 20, 110, 219, 259, yellow
-    );
-
-    lgfx_draw_line(
-        &surface, 219, 110, 20, 259, yellow
-    );
-
-    lgfx_draw_line(
-        &surface, 15, 15, 224, 15, white
-    );
-
-    lgfx_draw_line(
-        &surface, 15, 15, 15, 264, white
-    );
-
-    lgfx_draw_line(
-        &surface, 224, 15, 224, 264, white
-    );
-
-    lgfx_draw_line(
-        &surface, 15, 264, 224, 264, white
+    lgfx_draw_rect(
+        &surface, 200, 50, 150, 100, green
     );
 
     lcd_flush(panel, &surface, done);
