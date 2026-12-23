@@ -1,7 +1,7 @@
 {
     "version":            "1.1",
     "project_name":       "LiquidGFX",
-    "project_version":    "8013d89-dirty",
+    "project_version":    "bbd2d29-dirty",
     "project_path":       "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX",
     "idf_path":           "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1",
     "build_dir":          "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/build",
@@ -903,14 +903,14 @@
             "target": "___idf_esp_psram",
             "prefix": "idf",
             "dir": "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram",
-            "type": "CONFIG_ONLY",
+            "type": "LIBRARY",
             "lib": "__idf_esp_psram",
             "reqs": [],
             "priv_reqs": [ "heap", "spi_flash", "esp_mm" ],
             "managed_reqs": [],
             "managed_priv_reqs": [],
-            "file": "",
-            "sources": [],
+            "file": "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/build/esp-idf/esp_psram/libesp_psram.a",
+            "sources": [ "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram/esp_psram.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram/mmu_psram_flash.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram/esp32s3/esp_psram_impl_octal.c" ],
             "include_dirs": [ "include" ]
         },
         "esp_ringbuf": {
@@ -1270,7 +1270,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "/home/arekstasko/sources/repos/LiquidGFX/LiquidGFX/build/esp-idf/newlib/libnewlib.a",
-            "sources": [ "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/assert.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/heap.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/locks.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/poll.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/pthread.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/random.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/getentropy.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/reent_init.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/newlib_init.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/syscalls.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/termios.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/stdatomic.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/time.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/sysconf.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/realpath.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/scandir.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/port/esp_time_impl.c" ],
+            "sources": [ "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/abort.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/assert.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/heap.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/locks.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/poll.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/pthread.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/random.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/getentropy.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/reent_init.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/newlib_init.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/syscalls.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/termios.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/stdatomic.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/time.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/sysconf.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/realpath.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/scandir.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/port/xtensa/stdatomic_s32c1i.c", "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/port/esp_time_impl.c" ],
             "include_dirs": [ "platform_include" ]
         },
         "nvs_flash": {
