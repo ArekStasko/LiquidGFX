@@ -184,21 +184,100 @@ static void run_lgfx_test(
 
     lgfx_surface_clear(&surface, black);
 
-    lgfx_point_t points[] = {
-      {200, 50},
-      {200, 100},
-      {150, 100},
-      {150, 50},
-      {175, 25},
+    lgfx_point_t house_roof[] = {
+      {210, 180},
+      {70, 180},
+      {140, 100},
     };
 
-    lgfx_points_t points_collection = {
-      .points = points,
-      .size = sizeof(points) / sizeof(points[0]),
+    lgfx_points_t house_roof_collection = {
+      .points = house_roof,
+      .size = sizeof(house_roof) / sizeof(house_roof[0]),
+    };
+
+    lgfx_point_t house_walls[] = {
+      {200, 180},
+      {200, 280},
+      {80, 280},
+      {80, 180},
+    };
+
+    lgfx_points_t house_walls_collection = {
+      .points = house_walls,
+      .size = sizeof(house_walls) / sizeof(house_walls[0]),
+    };
+
+    lgfx_point_t house_window2[] = {
+      {180, 200},
+      {180, 230},
+      {160, 230},
+      {160, 200},
+    };
+
+    lgfx_points_t house_window2_collection = {
+      .points = house_window2,
+      .size = sizeof(house_window2) / sizeof(house_window2[0]),
+    };
+
+
+    lgfx_point_t house_window1[] = {
+      {120, 200},
+      {120, 230},
+      {100, 230},
+      {100, 200},
+    };
+
+    lgfx_points_t house_window1_collection = {
+      .points = house_window1,
+      .size = sizeof(house_window1) / sizeof(house_window1[0]),
+    };
+
+    lgfx_point_t house_door[] = {
+      {130, 240},
+      {130, 280},
+      {150, 280},
+      {150, 240},
+    };
+
+    lgfx_points_t house_door_collection = {
+      .points = house_door,
+      .size = sizeof(house_door) / sizeof(house_door[0]),
     };
 
     lgfx_draw_shape(
-        &surface, points_collection, blue, true
+        &surface, house_walls_collection, blue, true
+    );
+
+    lgfx_draw_shape(
+        &surface, house_roof_collection, red, true
+    );
+
+    lgfx_draw_shape(
+        &surface, house_window1_collection, yellow, true
+    );
+
+    lgfx_draw_line(
+        &surface, 110, 200, 110, 230, black
+    );
+
+    lgfx_draw_line(
+        &surface, 100, 215, 120, 215, black
+    );
+
+    lgfx_draw_shape(
+        &surface, house_window2_collection, yellow, true
+    );
+
+    lgfx_draw_line(
+        &surface, 170, 200, 170, 230, black
+    );
+
+    lgfx_draw_line(
+        &surface, 160, 215, 180, 215, black
+    );
+
+    lgfx_draw_shape(
+        &surface, house_door_collection, red, true
     );
 
     lcd_flush(panel, &surface, done);
