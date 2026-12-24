@@ -184,12 +184,21 @@ static void run_lgfx_test(
 
     lgfx_surface_clear(&surface, black);
 
-    lgfx_draw_line(
-        &surface, 1, 40, 80, 120, red
-    );
+    lgfx_point_t points[] = {
+      {200, 50},
+      {200, 100},
+      {150, 100},
+      {150, 50},
+      {175, 25},
+    };
 
-    lgfx_draw_rect(
-        &surface, 200, 50, 150, 100, green
+    lgfx_points_t points_collection = {
+      .points = points,
+      .size = sizeof(points) / sizeof(points[0]),
+    };
+
+    lgfx_draw_shape(
+        &surface, points_collection, blue, true
     );
 
     lcd_flush(panel, &surface, done);
