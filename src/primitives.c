@@ -144,15 +144,14 @@ void lgfx_fill_shape(
         }
 
 		qsort(intersections, intersection_count, sizeof(float), cmp_int);
-        for(size_t i = 0; i < intersection_count/2; i += 2)
-        {
+        for (size_t i = 0; i + 1 < intersection_count; i += 2)
           lgfx_draw_line(surface, intersections[i], y, intersections[i+1], y, color);
-        }
 
     }
 
     free(intersections);
 }
+
 void lgfx_draw_shape(
     lgfx_surface_t *surface,
     lgfx_points_t points,
@@ -179,4 +178,67 @@ void lgfx_draw_shape(
 
     if(fill)
       lgfx_fill_shape(surface, points, color);
+}
+
+static void draw_circle_points(
+    lgfx_surface_t *surface,
+    int cx,
+    int cy,
+    int x,
+    int y,
+    lgfx_color_t color
+)
+{
+    lgfx_surface_set_pixel(surface, cx + x, cy + y, color);
+    lgfx_surface_set_pixel(surface, cx - x, cy + y, color);
+    lgfx_surface_set_pixel(surface, cx + x, cy - y, color);
+    lgfx_surface_set_pixel(surface, cx - x, cy - y, color);
+
+    lgfx_surface_set_pixel(surface, cx + y, cy + x, color);
+    lgfx_surface_set_pixel(surface, cx - y, cy + x, color);
+    lgfx_surface_set_pixel(surface, cx + y, cy - x, color);
+    lgfx_surface_set_pixel(surface, cx - y, cy - x, color);
+}
+
+void lgfx_draw_circle(
+    lgfx_surface_t *surface,
+    lgfx_point_t center,
+    int radius,
+    lgfx_color_t color
+)
+{
+  	if (radius < 0)
+    	return;
+
+	if (validate_parameters(surface) == false)
+        return;
+
+    int x = 0;
+    int y = radius;
+    int d = 1 - radius;
+
+    while (x <= y)
+    {
+	  draw_circle_points(
+    	surface,
+    	center.x,
+    	center.y,
+    	x,
+    	y,
+    	color
+	  );
+
+      x += 1;
+      if(d < 0)
+      {
+        d = d+2*x+1;
+        continue;
+      }
+
+      if(d >= 0)
+      {
+        y = y-1;
+        d = d+2*(x-y)+1;
+      }
+    }
 }

@@ -182,25 +182,18 @@ static void run_lgfx_test(
         lgfx_rgb565(255, 255, 0);
 
 
-    lgfx_point_t rect[] = {
-      {200, 180},
-      {200, 280},
-      {80, 280},
-      {80, 180},
-    };
+	lgfx_point_t center = {
+    	.x = 120,
+    	.y = 140
+	};
 
-    lgfx_points_t rect_collection = {
-      .points = rect,
-      .size = sizeof(rect) / sizeof(rect[0]),
-    };
+	lgfx_surface_clear(&surface, lgfx_rgb565(0, 0, 0));
 
-    lgfx_draw_shape(
-        &surface, rect_collection, blue, true
-    );
-
-    lgfx_point_t circle_center = {100, 100};
-
-    lgfx_draw_circle(&surface, circle_center, 20, red);
+	lgfx_draw_circle(&surface, center, 20, lgfx_rgb565(255, 0, 0));
+	lgfx_draw_circle(&surface, center, 40, lgfx_rgb565(0, 255, 0));
+	lgfx_draw_circle(&surface, center, 60, lgfx_rgb565(0, 0, 255));
+	lgfx_draw_circle(&surface, center, 80, lgfx_rgb565(255, 255, 0));
+	lgfx_draw_circle(&surface, center, 100, lgfx_rgb565(255, 255, 255));
 
     lcd_flush(panel, &surface, done);
 

@@ -49,6 +49,13 @@ void lgfx_surface_clear(
     lgfx_color_t color
 );
 
+bool lgfx_surface_set_pixel(
+    lgfx_surface_t *surface,
+    int x,
+    int y,
+    lgfx_color_t color
+);
+
 void lgfx_draw_line(
     lgfx_surface_t *surface,
     int x0,
@@ -65,12 +72,11 @@ void lgfx_draw_shape(
     bool fill
 );
 
-bool lgfx_surface_set_pixel(
+void lgfx_draw_circle(
     lgfx_surface_t *surface,
-    int x,
-    int y,
+    lgfx_point_t center,
+    int radius,
     lgfx_color_t color
 );
-
 
 #endif //LIQUIDGFX_H
