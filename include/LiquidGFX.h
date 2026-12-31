@@ -76,7 +76,8 @@ void lgfx_draw_circle(
     lgfx_surface_t *surface,
     lgfx_point_t center,
     int radius,
-    lgfx_color_t color
+    lgfx_color_t color,
+    bool fill
 );
 
 #endif //LIQUIDGFX_H

@@ -68,6 +68,15 @@ void lgfx_draw_line(
     }
 }
 
+void lgfx_fill_circle_shape(
+    lgfx_surface_t *surface,
+    lgfx_point_t center,
+    lgfx_color_t color
+)
+{
+
+}
+
 void lgfx_fill_shape(
     lgfx_surface_t *surface,
     lgfx_points_t points,
@@ -204,7 +213,8 @@ void lgfx_draw_circle(
     lgfx_surface_t *surface,
     lgfx_point_t center,
     int radius,
-    lgfx_color_t color
+    lgfx_color_t color,
+    bool fill
 )
 {
   	if (radius < 0)
@@ -241,4 +251,7 @@ void lgfx_draw_circle(
         d = d+2*(x-y)+1;
       }
     }
+
+    if(fill)
+		lgfx_fill_circle_shape(surface, center, color);
 }
